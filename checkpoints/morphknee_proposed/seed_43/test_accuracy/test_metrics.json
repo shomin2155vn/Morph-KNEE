@@ -1,0 +1,15 @@
+{
+  "branch": "proposed_ssl",
+  "seed": 43,
+  "selection": "accuracy",
+  "selected_epoch": 25,
+  "val_macro_f1_at_selected": 0.6457332212255879,
+  "val_accuracy_at_selected": 0.6797546012269938,
+  "test_n": 1636,
+  "accuracy": 0.6772616136919315,
+  "macro_precision": 0.658423874571926,
+  "macro_recall": 0.6130504175806591,
+  "macro_f1": 0.6193146353385292,
+  "macro_ovr_auc": 0.9037801604158092,
+  "loss": 0.7553870164969149
+}

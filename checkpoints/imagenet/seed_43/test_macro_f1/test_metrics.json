@@ -1,0 +1,15 @@
+{
+  "branch": "imagenet",
+  "seed": 43,
+  "selection": "macro_f1",
+  "selected_epoch": 11,
+  "val_macro_f1_at_selected": 0.657319634617197,
+  "val_accuracy_at_selected": 0.6503067484662577,
+  "test_n": 1636,
+  "accuracy": 0.6485330073349633,
+  "macro_precision": 0.640698582902558,
+  "macro_recall": 0.651748583067927,
+  "macro_f1": 0.6434831649034966,
+  "macro_ovr_auc": 0.8893913564174898,
+  "loss": 0.8280153303682658
+}

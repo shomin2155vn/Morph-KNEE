@@ -1,0 +1,24 @@
+# Downstream KL 0-4 Classification Requirements (Full Fine-Tuning & Linear Probing)
+# Tested environment: Google Colab (Python 3.13, NVIDIA A100/L4, PyTorch 2.11.0+cu130 / 2.14.1+cu130)
+#
+# Note on CUDA PyTorch:
+#   If installing locally on an NVIDIA GPU, install CUDA-enabled PyTorch + torchvision first from
+#   https://pytorch.org/get-started/locally/, then run:
+#   pip install -r requirements-finetuning.txt
+
+# Core deep learning (torchvision used for ImageNet-1K 2D->3D DenseNet-121 baseline)
+torch>=2.3.0
+torchvision>=0.18.0
+
+# Data handling & evaluation metrics
+numpy>=2.0.0
+pandas>=2.2.0
+scikit-learn>=1.4.0
+
+# Visualization & progress logging
+matplotlib>=3.8.0
+tqdm>=4.66.0
+
+# Notebook runtime (not needed if running on Google Colab)
+ipython>=8.0.0
+jupyter>=1.0.0

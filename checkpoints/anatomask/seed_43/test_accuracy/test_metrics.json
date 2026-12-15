@@ -1,0 +1,15 @@
+{
+  "branch": "anatomask_student",
+  "seed": 43,
+  "selection": "accuracy",
+  "selected_epoch": 29,
+  "val_macro_f1_at_selected": 0.6161648280004559,
+  "val_accuracy_at_selected": 0.6723926380368098,
+  "test_n": 1636,
+  "accuracy": 0.6503667481662592,
+  "macro_precision": 0.604942281075674,
+  "macro_recall": 0.6195081416999949,
+  "macro_f1": 0.5886903899297449,
+  "macro_ovr_auc": 0.8975954358086904,
+  "loss": 0.8084234156643557
+}

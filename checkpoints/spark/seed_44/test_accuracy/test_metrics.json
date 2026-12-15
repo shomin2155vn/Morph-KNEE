@@ -1,0 +1,15 @@
+{
+  "branch": "spark_ssl",
+  "seed": 44,
+  "selection": "accuracy",
+  "selected_epoch": 41,
+  "val_macro_f1_at_selected": 0.6560202012754687,
+  "val_accuracy_at_selected": 0.6871165644171779,
+  "test_n": 1636,
+  "accuracy": 0.6625916870415648,
+  "macro_precision": 0.6430182423116959,
+  "macro_recall": 0.651524868899935,
+  "macro_f1": 0.6437653059486046,
+  "macro_ovr_auc": 0.8973950310290288,
+  "loss": 0.8488369989220262
+}
